@@ -17,7 +17,7 @@
 
 - 🧠 I work across **classical ML, deep learning, NLP, and computer vision**, with a focus on shipping models as usable products.
 - 🤖 Currently building **agentic AI systems** with LangGraph, LLMs, and RAG.
-- 🏆 Active on [**Kaggle**](https://www.kaggle.com/kunaldesale2408): medical imaging (RSNA), the IEEE Big Data Cup, and tabular competitions.
+- 🏆 [**Kaggle**](https://www.kaggle.com/kunaldesale2408) Notebooks Expert, 26 competitions solo. Best finishes: **8th of 1,070** (Soil Grain Size from Images) and **top 8%** in ARC Prize 2026 (ARC-AGI-2).
 - ⚙️ I care about the engineering around the model: leakage-free validation, experiment tracking, APIs, Docker, and CI.
 
 ---
@@ -27,14 +27,26 @@
 | Project | What it does | Stack |
 |:--|:--|:--|
 | 🤖 [**Autonomous AI Data Scientist**](https://github.com/kunaldesale2408/autonomous-ai-data-scientist) | Agentic AutoML platform: upload a dataset and a graph of AI agents cleans it, runs EDA, engineers features, tunes models, explains them with SHAP, deploys, and monitors drift. | LangGraph · FastAPI · Celery · MLflow · Optuna |
-| 🚦 [**TrafficFlowBench — IEEE Big Data Cup 2026**](https://github.com/kunaldesale2408/TrafficFlowBench-2026) | Freeway traffic state reconstruction, queue forecasting, physics-compliance checks, and origin-destination matrix estimation; 0.8676 on the public leaderboard (top ~200 of 627+ teams). | LightGBM · CatBoost · NNLS · Traffic flow theory |
-| 🩻 [**RSNA Knee Abnormality Detection**](https://github.com/kunaldesale2408/rsna-knee-abnormality-detection) | Kaggle solution detecting 12 knee abnormalities from multi-series MRI: 2.5D multi-plane attention models, LLM-assisted report labeling, and a multi-backbone ensemble. | PyTorch · DINOv2 · ConvNeXt · DICOM |
+| 🩻 [**RSNA Knee Abnormality Detection**](https://github.com/kunaldesale2408/rsna-knee-abnormality-detection) | Kaggle research competition, 922nd of 6,299 teams (top 15%). Detects 12 knee abnormalities from multi-series MRI: 2.5D multi-plane attention models, LLM-assisted report labeling, and a multi-backbone ensemble. | PyTorch · DINOv2 · ConvNeXt · DICOM |
 | 💘 [**CupidAgent — Agentic Matching Platform**](https://github.com/kunaldesale2408/agentic-dating-platform) | AI agents represent real people, hold simulated multi-turn "dates" with each other, and produce evidence-backed compatibility rankings. | TypeScript · LLM Agents · Playwright · Zod |
 | 🏢 [**TenantEase AI Copilot**](https://github.com/kunaldesale2408/cynbit-tenantease-ai) | Three ML modules for a property-management SaaS: tenant risk scoring (ROC-AUC ~0.91), maintenance-request triage, and rent pricing. | XGBoost · SHAP · FastAPI · Streamlit |
 | 📦 [**Supply Chain Risk & Demand Forecasting**](https://github.com/kunaldesale2408/Intelligent-Supply-Chain-Risk-Prediction-Demand-Forecasting-Platform) | Demand forecasting, stockout prediction, and supplier risk scoring with walk-forward validation, a model registry, and a secured REST API. | FastAPI · MLflow · Streamlit · Plotly |
 | 📄 [**AI Resume Screening System**](https://github.com/kunaldesale2408/resume-screening-system) | Ranks resumes against job descriptions with NLP; 85%+ match accuracy on a hand-labeled set. | spaCy · TF-IDF · FastAPI · Docker |
+| 🚦 [**TrafficFlowBench — IEEE Big Data Cup 2026**](https://github.com/kunaldesale2408/TrafficFlowBench-2026) | Freeway traffic state reconstruction, queue forecasting, physics-compliance checks, and origin-destination matrix estimation; finished 197th of 801 teams. | LightGBM · CatBoost · NNLS · Traffic flow theory |
 | ⚡ [**Kaggle S6E9: EV Purchase Prediction**](https://github.com/kunaldesale2408/kaggle-playground-s6e9-ev-purchases) | 5-fold XGBoost pipeline on 530K rows; 0.942 ROC-AUC on the public leaderboard, with ensembles and stacking benchmarked against it. | XGBoost · LightGBM · CatBoost |
 | ❤️ [**ECG Cardiovascular Disease Detection**](https://github.com/kunaldesale2408/Final-Semester-Project) | Converts paper ECG images into 1-D signals (P, QRS, T waves) and classifies four cardiac conditions, served through a web app. | OpenCV · scikit-image · scikit-learn · Streamlit |
+
+---
+
+## Kaggle Highlights
+
+| Competition | Type | Result |
+|:--|:--|:--|
+| Predicting Soil Grain Size from Images | Computer vision | **8th of 1,070** (top 1%) |
+| ARC Prize 2026: ARC-AGI-2 | AI reasoning | 259th of 3,543 (top 8%) |
+| RSNA Knee Abnormality Detection | Medical imaging research | 922nd of 6,299 (top 15%) |
+| Pokémon TCG AI Battle | Game-playing agents | 1,125th of 6,807 (top 17%) |
+| Playground Series S6E8 | Tabular ML | 165th of 3,531 (top 5%) |
 
 ---
 
